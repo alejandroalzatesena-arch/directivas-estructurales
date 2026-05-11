@@ -1,0 +1,30 @@
+<div class="contenedor-principal">
+  
+  <button 
+    (click)="gestionarAccion()" 
+    [disabled]="estado === 'Cargando'"
+    [ngClass]="estado === 'Exito' ? 'btn-rojo' : 'btn-azul'">
+    {{ estado === 'Exito' ? 'Borrar' : 'Cargar' }}
+  </button>
+
+  <div class="tarjeta-datos">
+    
+    <div *ngIf="estado === 'Pendiente'" class="info-texto">
+      Esperando para cargar datos...
+    </div>
+
+    <div *ngIf="estado === 'Cargando'" class="info-texto cargando">
+      Solicitando bandas... (2s)
+    </div>
+
+    <ul *ngIf="estado === 'Exito'" class="lista-bandas">
+      <li *ngFor="let banda of bandas">
+        {{ banda }}
+      </li>
+    </ul>
+
+  </div>
+
+  <p class="status-footer">ESTADO ACTUAL: {{ estado | uppercase }}</p>
+
+</div>

@@ -1,0 +1,71 @@
+.contenedor-principal {
+  width: 350px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-bottom: 15px;
+  transition: opacity 0.2s;
+
+  &:disabled {
+    background-color: #bdc3c7;
+    cursor: not-allowed;
+  }
+}
+
+.btn-azul {
+  background-color: #2980b9;
+  color: white;
+  &:hover { opacity: 0.9; }
+}
+
+.btn-rojo {
+  background-color: #e74c3c;
+  color: white;
+  &:hover { opacity: 0.9; }
+}
+
+.tarjeta-datos {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  min-height: 220px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.info-texto {
+  padding: 80px 20px;
+  text-align: center;
+  color: #7f8c8d;
+}
+
+.cargando {
+  color: #2980b9;
+  font-weight: bold;
+}
+
+.lista-bandas {
+  list-style: none;
+
+  li {
+    padding: 15px 20px;
+    border-bottom: 1px solid #f1f1f1;
+    color: #2c3e50;
+
+    &:last-child {
+      border-bottom: none;
+    }
+  }
+}
+
+.status-footer {
+  text-align: right;
+  font-size: 0.75rem;
+  color: #95a5a6;
+  margin-top: 10px;
+}
